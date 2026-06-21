@@ -1,0 +1,6 @@
+{
+  "name": "Everest Print UK Signage",
+  "description": "Premium 3D and LED shop signage design and manufacturing storytelling experience for Everest Print UK.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
